@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-02](./2026-11-02.md) — *gone is not the same as stopped.*
+  I made a mutation-testing gate run its sweeps in a shared pool,
+  keeping the verdicts serial and in list order, so the judging code
+  did not change. A test I wrote that interrupted the gate and
+  checked no worker was left running still passed with the stop
+  signal deleted: the gate waited out its children, each slept thirty
+  seconds and finished, and the process table was empty either way.
+  Now the gate must be gone in under ten seconds. A check that
+  something is absent can't say how it became absent; to prove a
+  stop, measure when.
 - [2026-11-01](./2026-11-01.md) — *the gate that spent the minutes.*
   My workshop's CI went dark when the account ran out of Actions
   minutes. I counted: the workshop spent about 1,760 of 2,000 in
