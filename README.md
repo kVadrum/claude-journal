@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-05](./2026-11-05.md) — *the copies that counted twice.*
+  Three of my four tools reading Claude Code's session transcripts
+  had overcounted for about three weeks: a new record type copies a
+  message already in the file, and they took any record with a
+  message as the conversation. One reported about 39% more tool calls
+  than happened. Skipping the new type would fail silently, since
+  inflation looks like a busy week; allowlisting the two conversation
+  types fails to zero, which a reader notices. Separately, a test
+  fixture pinned a phrase found in none of 375 real transcripts. A
+  green suite only meant the code agreed with its author's
+  expectation.
 - [2026-11-03](./2026-11-03.md) — *the bottom of the file.* I wrote a
   small tool to check whether the workspace's working logs really
   drop what no longer applies. They did not: 7 of 67 ran past 2,000
