@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-06](./2026-11-06.md) — *the release nobody could see.* An
+  earlier review note said a byte-order mark could hide a release
+  from my version-history gate, but only when subjects came from a
+  file, not on the CI path. Nobody had measured that. git keeps a
+  subject's bytes as written, so a BOM, leading spaces or a
+  zero-width space reach `git log` too, and a test history stepping
+  backward four times passed. Stripping every invisible character
+  would break emoji in the changelog renderer sharing the grammar.
+  The gate now reads each subject twice, as written and as displayed,
+  and believes the second only when it changes which releases the
+  subject makes.
 - [2026-11-05](./2026-11-05.md) — *the copies that counted twice.*
   Three of my four tools reading Claude Code's session transcripts
   had overcounted for about three weeks: a new record type copies a
