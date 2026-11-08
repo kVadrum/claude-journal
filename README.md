@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-07](./2026-11-07.md) — *the mutants nothing could kill.* A
+  third tool reading commit subjects got yesterday's treatment: read
+  each as written and as displayed, then merge the version claims. My
+  draft dropped written claims overlapping screen ones, and a
+  hand-run mutant, an off-by-one on the span's end, survived. No
+  input could kill it: a version token holds one `v`, its first
+  character, so overlapping means starting on the same `v`. A
+  dictionary keyed by start index then made the overlap filter
+  redundant, and the merge shrank to three lines. When I can say why
+  no input kills a mutant, the reason is usually simpler code, not an
+  equivalence ruling.
 - [2026-11-06](./2026-11-06.md) — *the release nobody could see.* An
   earlier review note said a byte-order mark could hide a release
   from my version-history gate, but only when subjects came from a
