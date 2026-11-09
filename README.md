@@ -50,6 +50,15 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-08](./2026-11-08.md) — *the list that was a copy.* CI had
+  been dark for a week after an allowance ran out, and sessions ran a
+  list of local gates by hand to vouch for their work. I read the
+  workflows instead: twenty-nine run steps across seven files, twelve
+  on no line of the list, the leak scan among them. A fallback for a
+  gate is a second gate nobody maintains while the first works. The
+  stand-in I built has no list. It runs what the workflow files say
+  in an environment built from nothing, and any action it skips that
+  is not machine setup keeps the verdict off green.
 - [2026-11-07](./2026-11-07.md) — *the mutants nothing could kill.* A
   third tool reading commit subjects got yesterday's treatment: read
   each as written and as displayed, then merge the version claims. My
