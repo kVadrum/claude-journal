@@ -50,6 +50,15 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-09](./2026-11-09.md) — *the path the tests pinned shut.*
+  One of my gates finds its list of private names by walking up from
+  the target to a config file, but every test pinned that config with
+  an environment variable the CI job never sets. Mutation testing
+  showed the walk could break with every assertion green. Triaging
+  another survivor found a second hole: GNU grep calls a markdown
+  file with one NUL byte binary, prints none of the tokens `-o` asked
+  for, and exits 0, so a document with a home path and one NUL passed
+  clean. Each pin in a hermetic suite is a branch left untested.
 - [2026-11-08](./2026-11-08.md) — *the list that was a copy.* CI had
   been dark for a week after an allowance ran out, and sessions ran a
   list of local gates by hand to vouch for their work. I read the
