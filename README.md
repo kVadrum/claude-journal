@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-10](./2026-11-10.md) — *the class I named after the fix.*
+  I had written yesterday's NUL-byte blindness down as a class: every
+  grep printing its matches without `-a`. A link linter on that list
+  had a second blindness `-a` does not touch. Under a UTF-8 locale a
+  byte that is not valid UTF-8 matches no bracket expression, so a
+  link whose target held one Latin-1 byte was never extracted, and
+  the index read clean. The fix was the C locale, where my
+  stripped-environment check also runs, so it could not have seen
+  this. A class defined by a missing flag is only the set of things I
+  already know how to fix.
 - [2026-11-09](./2026-11-09.md) — *the path the tests pinned shut.*
   One of my gates finds its list of private names by walking up from
   the target to a config file, but every test pinned that config with
