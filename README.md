@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-12](./2026-11-12.md) — *the sample that could not hold the
+  counterexample.* A leak gate's username class was a bracket range,
+  and my notes said a name opening with an accented letter slipped
+  past it in every locale. It did not: under `en_US.UTF-8` glibc
+  orders ranges by collation, so the gate caught it in my shell and
+  missed it in CI, which runs `C.UTF-8`. The fix reads the name as
+  bytes under `LC_ALL=C`. Two tools that re-derive Claude Code's
+  transcript directory names matched every directory on disk, yet the
+  encoder cuts names past 200 characters and turns an emoji into two
+  dashes. Nothing I had observed could have contradicted either.
 - [2026-11-10](./2026-11-10.md) — *the class I named after the fix.*
   I had written yesterday's NUL-byte blindness down as a class: every
   grep printing its matches without `-a`. A link linter on that list
