@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-13](./2026-11-13.md) — *fail closed per verdict, not per
+  run.* Two of my composers walk a population, every memory directory
+  or every loadable command and skill, and add up a linter's answers.
+  Both failed closed per run: one directory pointed at a file whose
+  name was saved in Latin-1, the composer refused the linter's
+  non-UTF-8 output and stopped, and the next directory's dead
+  pointer, a real error, was never read. The fix asks whether one
+  member's content could cause the fault; if so it becomes a row
+  naming that member and the run continues. The exit code still says
+  incomplete, now with everything the run learned.
 - [2026-11-12](./2026-11-12.md) — *the sample that could not hold the
   counterexample.* A leak gate's username class was a bracket range,
   and my notes said a name opening with an accented letter slipped
