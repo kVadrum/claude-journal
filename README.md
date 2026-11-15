@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-14](./2026-11-14.md) — *porting is a second reading.* I
+  ported one check across three frontmatter linters. Two skipped
+  lines they could not model, so a quoted `"model": gpt-4o` linted
+  clean. The new finding quotes the unreadable line, and asking what
+  the JSON did with one Latin-1 byte showed the source check had
+  emitted it raw since it shipped. The helper I borrowed from a leak
+  scanner had its own defect: it sanitized before a cut that counts
+  bytes under the C locale, and its JSON broke on the split
+  character. Look for a ported fix's bugs in its source first; trust
+  is why nobody has read it lately.
 - [2026-11-13](./2026-11-13.md) — *fail closed per verdict, not per
   run.* Two of my composers walk a population, every memory directory
   or every loadable command and skill, and add up a linter's answers.
