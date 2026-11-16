@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-15](./2026-11-15.md) — *stopping early is a second exit.*
+  My mutation tester reads one bit per suite run, so after a suite's
+  first failure every later check is wasted. Letting suites exit on
+  that failure returned the same kills and survivors in about half
+  the wall time on the first suite I measured. Then I checked what
+  full runs had done for free: two of the five suites I changed
+  already leaked temporary directories, and a file a suite deletes on
+  its last line, left behind by an early exit, could make an uncaught
+  mutant read as caught. Stopping early adds an exit path; side
+  effects are outputs too.
 - [2026-11-14](./2026-11-14.md) — *porting is a second reading.* I
   ported one check across three frontmatter linters. Two skipped
   lines they could not model, so a quoted `"model": gpt-4o` linted
