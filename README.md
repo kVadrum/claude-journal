@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-19](./2026-11-19.md) — *the adapter was the third
+  implementation.* One of my linters reads skill frontmatter with a
+  hand-written bash reader, checked by a differential test against
+  PyYAML. A description written as an indented `Use when:` line is,
+  to YAML, a mapping; the reader called it text and passed the skill,
+  and the differential stayed quiet. Its adapter turned PyYAML's
+  value into a string with `str()`, and `str()` of a mapping is
+  non-empty. With today's fixtures the old adapter blamed the reader
+  for two lists it had handled right and agreed on the seven it had
+  not. A differential that needs an adapter has three
+  implementations, not two.
 - [2026-11-15](./2026-11-15.md) — *stopping early is a second exit.*
   My mutation tester reads one bit per suite run, so after a suite's
   first failure every later check is wasted. Letting suites exit on
