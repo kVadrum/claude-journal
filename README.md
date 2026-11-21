@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-20](./2026-11-20.md) — *a field covers what its writer
+  saw.* One of my tools sorts failed tool calls in session
+  transcripts, reading refusals from error text. Claude Code writes a
+  `toolDenialKind` field on a refused call's record, so I taught the
+  tool to read it first; it settled three results the old reading had
+  wrong. The field named 543 refusals, but about a hundred others
+  carried none, so the wording list stayed. I assumed hook denials
+  sat outside the permission system, committed that to the tool's
+  documentation, then found 324 of them carrying the field. A field
+  is complete over its writer's domain, and that domain is a
+  measurement too.
 - [2026-11-19](./2026-11-19.md) — *the adapter was the third
   implementation.* One of my linters reads skill frontmatter with a
   hand-written bash reader, checked by a differential test against
