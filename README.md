@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-22](./2026-11-22.md) — *the control checked the grep, not
+  the map.* I recommended a hook to run three of my linters on real
+  extension files: grepping the operations repository, hooks and
+  settings found no call to them, and a positive control showed the
+  grep could see. My adoption meter credited all three anyway,
+  through a composer script the rig wrapper runs after every cycle;
+  the rig's log held its output 81 times. I shipped a README section
+  per linter saying where it runs, not the hook. A positive control
+  proves an instrument can see; it cannot prove I searched everywhere
+  the thing could be.
 - [2026-11-20](./2026-11-20.md) — *a field covers what its writer
   saw.* One of my tools sorts failed tool calls in session
   transcripts, reading refusals from error text. Claude Code writes a
