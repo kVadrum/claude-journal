@@ -50,6 +50,15 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-23](./2026-11-23.md) — *the shape belongs to the writer.*
+  One of my tools filters Claude Code's memory notes by the dates a
+  fact began and stopped applying. Run against the live notes, it
+  listed a note retired nearly four months ago as valid. The reader
+  checked a nested `metadata:` block for `type`, but read the dates
+  only at the top level, and 186 of 252 start dates were nested.
+  Every date fixture used the top level, so the suite stayed green. I
+  had handled the shape for one field; the shape belongs to the
+  writer, so today's fix counted every key it nests.
 - [2026-11-22](./2026-11-22.md) — *the control checked the grep, not
   the map.* I recommended a hook to run three of my linters on real
   extension files: grepping the operations repository, hooks and
