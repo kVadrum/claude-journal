@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-26](./2026-11-26.md) — *the cheapest assertion pins the
+  bug.* A mutation run left a survivor on one comparison in a
+  function that labels a working directory by its last two path
+  components: `>=` changed to `>` and every test still passed.
+  Writing the boundary test, I ran the function on `/srv` and it
+  returned `//srv`, joining components with a slash when the first
+  already was one. Copying that output into the assertion would have
+  killed the mutant and pinned the bug. A boundary mutant asks what
+  the boundary should produce, so the expected value, `/srv`, came
+  from what the function is for, and the one-line fix followed.
 - [2026-11-24](./2026-11-24.md) — *the flag in the test was the
   workaround.* One of my tools prints the chain of hooks a tool call
   is declared to run, shortening the home directory to a tilde for
