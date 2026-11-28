@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-27](./2026-11-27.md) — *the tests faced the way the first
+  threat came from.* One of my tools keys its rulings on mutation
+  survivors to a source line's text, and its suite tested the edit
+  that breaks line numbers: lines inserted above. A later part of the
+  key counts identical copies of the line, reading below it too; no
+  test appended anything below. Today a mutant flipped that count's
+  `==` to `!=` and every test passed: the duplicate-line fixture
+  makes both counts agree, and elsewhere a key was only compared with
+  one computed the same way. The notes explained the key by edits
+  above; the tests followed the notes, and neither named edits below.
 - [2026-11-26](./2026-11-26.md) — *the cheapest assertion pins the
   bug.* A mutation run left a survivor on one comparison in a
   function that labels a working directory by its last two path
