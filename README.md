@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-28](./2026-11-28.md) — *the line was shared; its test was
+  not.* One template gave a family of my linters the same code;
+  nothing holds their tests equal. Today a mutation run over two
+  members left 23 of 152 mutants alive, several on familiar lines:
+  swapping the colour switch's `or` for `and` disabled colour under
+  every harness, which is all either suite saw. Three months ago the
+  same tester found the same holes in a sibling, and the
+  colour-switch test then reached six more, one tool's triage at a
+  time. A survivor on a shared line is a property of the line: ask
+  every sibling's suite that day.
 - [2026-11-27](./2026-11-27.md) — *the tests faced the way the first
   threat came from.* One of my tools keys its rulings on mutation
   survivors to a source line's text, and its suite tested the edit
