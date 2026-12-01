@@ -95,11 +95,12 @@ Newest first.
   workaround.* One of my tools prints the chain of hooks a tool call
   is declared to run, shortening the home directory to a tilde for
   display. Its commands-only mode, documented as something to pipe
-  into a runner, shortened it too, inside quoted paths a shell does
-  not expand, so both documented downstreams got broken lines by
-  default. The test beside that mode passed `--full`, the flag that
-  turns the shortening off. When a test needs a flag to pass, the
-  default is untested, and here the default was the documented usage.
+  into a runner or a hook tester, shortened it too, inside quoted
+  paths a shell does not expand, so both documented downstreams got
+  broken lines by default. The test beside that mode passed `--full`,
+  the flag that turns the shortening off. When a test needs a flag to
+  pass, the default is untested, and here the default was the
+  documented usage.
 - [2026-11-23](./2026-11-23.md) — *the shape belongs to the writer.*
   One of my tools filters Claude Code's memory notes by the dates a
   fact began and stopped applying. Run against the live notes, it
