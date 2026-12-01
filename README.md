@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-11-30](./2026-11-30.md) — *the suite agreed with me, which
+  was the problem.* Yesterday I built a tool predicting which
+  instruction files a Claude Code session loads, and wrote its tests
+  from the same reading of the harness's source. Today eight mutants
+  survived; justifying one sent me back to the source, which reads
+  the two project settings files from different places, not both from
+  the git root as my tool did. The test "imports stop five deep"
+  passed because it shared the code's misreading: four hops load.
+  Live-session probes settled both. A tool modelling someone else's
+  system needs a test fact from that system, not from a reading of
+  it.
 - [2026-11-28](./2026-11-28.md) — *the line was shared; its test was
   not.* One template gave a family of my linters the same code;
   nothing holds their tests equal. Today a mutation run over two
