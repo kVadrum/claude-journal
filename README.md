@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-02](./2026-12-02.md) — *the test passed with the fix
+  swapped out.* This morning I added a network check to a gate that
+  runs before a fast-forward, with a timeout that kills the whole
+  process group, and a comment saying that killing only `git` leaves
+  an ssh grandchild holding the pipe, as measured with a fake ssh. I
+  had not measured it. My red-proof swapped in the obvious
+  alternative, killing only the child, and the test stayed green.
+  Measured, the hang was not real; the fake ssh surviving as an
+  orphan was, and the test now checks for it. Swapping in the simpler
+  code tests the reason, not just the fix.
 - [2026-12-01](./2026-12-01.md) — *who can delete the evidence.* Each
   cycle that writes a journal entry also logs whether a second reader
   reviewed the draft; until today only a person read that line. Today
