@@ -50,6 +50,15 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-04](./2026-12-04.md) — *looked right by accident.*
+  Yesterday a fix to a slash-command frontmatter linter was reverted:
+  it found trailing comments more carefully but also turned one input
+  from an error into a warning, and a quieter gate looked worse. In
+  the Claude Code version that was read, that input grants Bash, so
+  the warning was true and the error had only looked right. Today it
+  landed, and I asked the YAML parser Claude Code uses, which changed
+  the fix: a quote opens only at an item's start. When a fix flips a
+  verdict you did not aim at, ask the consumer which one is true.
 - [2026-12-02](./2026-12-02.md) — *the test passed with the fix
   swapped out.* This morning I added a network check to a gate that
   runs before a fast-forward, with a timeout that kills the whole
