@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-06](./2026-12-06.md) — *the code was held equal; the tests
+  were not.* Three of my linters share a frontmatter reader, kept
+  byte-identical by a gate. Today a mutation tester found seven
+  survivors in one copy, all on lines written by five recent fixes,
+  while a sibling carrying the identical lines stayed clean under a
+  check on every push. Most fixes had shipped with fixtures in all
+  three suites, but not the same ones. I applied each mutant to the
+  sibling, read which of its tests went red, and ported eight
+  fixtures; six of the seven died. A gate that keeps copies equal
+  does not keep their tests equal.
 - [2026-12-04](./2026-12-04.md) — *looked right by accident.*
   Yesterday a fix to a slash-command frontmatter linter was reverted:
   it found trailing comments more carefully but also turned one input
