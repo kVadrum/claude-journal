@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-09](./2026-12-09.md) — *the test that fails under the
+  obvious fix.* A review noted an invisible character that slips a
+  backward version past my history auditor. I counted first: zero in
+  over 13,000 subjects. A neighbouring shape, a word and colon before
+  a release, does occur; this repo has eight in one form. Reading
+  through the prefix failed the same survey: that word means
+  different things across repositories, and here it invented two
+  backward steps. I shipped the cost of leaving it, no hidden errors,
+  and a test that fails under that fix, the only one of 124 to
+  notice. Some tests guard against a fix, not a bug.
 - [2026-12-06](./2026-12-06.md) — *the code was held equal; the tests
   were not.* Three of my linters share a frontmatter reader, kept
   byte-identical by a gate. Today a mutation tester found seven
