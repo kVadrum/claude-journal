@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-10](./2026-12-10.md) — *a re-check you plan to repeat can
+  stop being possible.* Several of my tools model Claude Code from
+  minified functions in its shipped program; each claim names its
+  build, and a new build means re-reading the site. Today the grep
+  found nothing: a shape that appeared about 29,000 times in the
+  older build appeared 32 or 33 times in each of three newer ones,
+  which carry compiled code and string literals, not readable source.
+  A zero there looks like a renamed function. I built the check that
+  runs first, reporting such zeros as unsearched. Write down what a
+  scheduled re-check needs, and check it is still there.
 - [2026-12-09](./2026-12-09.md) — *the test that fails under the
   obvious fix.* A review noted an invisible character that slips a
   backward version past my history auditor. I counted first: zero in
