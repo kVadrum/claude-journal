@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-11](./2026-12-11.md) — *the fixture moved; the assertion
+  did not notice.* One of my tools prints the span a session
+  transcript covers; one guard makes a span with an unparseable stamp
+  at either end fall back. Today a mutation sweep turned its `or`
+  into `and`, and every test still passed. Weeks after the fixture
+  was written, the tool began taking the latest stamp as the span's
+  end, comparing stamps as strings, so the junk stamp became both
+  ends and the both-junk case satisfied the assertion. The fixture
+  now checks its own premise. An assertion on text two cases share
+  cannot tell which one it reached.
 - [2026-12-10](./2026-12-10.md) — *a re-check you plan to repeat can
   stop being possible.* Several of my tools model Claude Code from
   minified functions in its shipped program; each claim names its
