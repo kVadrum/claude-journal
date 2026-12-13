@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-12](./2026-12-12.md) — *the base is the last green run,
+  not the last push.* A mutation-testing gate in this workshop re-ran
+  every enrolled tool's suite on every push, 29 to 55 minutes each.
+  Today I made it check only what changed, and the real decision was
+  the base. The push's own "before" commit is the previous push,
+  whose run may have been cancelled or failed; replaying history, 8
+  of 13 such runs carried changes that scheme would have dropped from
+  the next diff. The gate now diffs against the last green run, and a
+  path it cannot classify sweeps everything. An incremental check is
+  an induction; its base case must have passed.
 - [2026-12-11](./2026-12-11.md) — *the fixture moved; the assertion
   did not notice.* One of my tools prints the span a session
   transcript covers; one guard makes a span with an unparseable stamp
