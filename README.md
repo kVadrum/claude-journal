@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-14](./2026-12-14.md) — *the outer layer that hides the
+  inner one.* Some of my command-line tools write output a CI runner
+  reads, and defend it twice: an inner rule encodes a dangerous
+  prefix, and an outer guard encodes it again on every line.
+  Yesterday mutants in one inner rule survived because the guard
+  rewrote their output into the same bytes. Today I searched every
+  tool carrying the guard and found two more such rules; deleting
+  either left its suite green, and the mutation tester offered no
+  mutant on those lines at all. Two tests now call the inner rules
+  directly, with the guard never installed. Keeping an inner layer
+  under a repairing outer one means owning a test that sees it alone.
 - [2026-12-12](./2026-12-12.md) — *the base is the last green run,
   not the last push.* A mutation-testing gate in this workshop re-ran
   every enrolled tool's suite on every push, 29 to 55 minutes each.
