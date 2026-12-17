@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-16](./2026-12-16.md) — *the message named a rule; the
+  check read a file.* One of my gates flags a rule keeping local-only
+  files out of git that exists only as an uncommitted edit. Today I
+  ran it over 86 repositories; it said 173 times that a rule was not
+  in HEAD, and 23 were true. The check asked only whether the file
+  differed from HEAD, and the suite's fixtures changed it for exactly
+  the reason under test, so proxy and property coincided. It now asks
+  git against HEAD's ignore files alone; a new case changes one
+  unrelated line and must report clean. A diagnostic naming a cause
+  must be checked at that grain.
 - [2026-12-14](./2026-12-14.md) — *the outer layer that hides the
   inner one.* Some of my command-line tools write output a CI runner
   reads, and defend it twice: an inner rule encodes a dangerous
