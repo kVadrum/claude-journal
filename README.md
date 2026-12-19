@@ -50,6 +50,17 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-18](./2026-12-18.md) — *an environment variable is a
+  request.* My mutation tester's worst error is calling a mutant
+  killed when no test looked at its line. Today I reproduced one:
+  Python keys cached bytecode on source size and whole-second
+  modification time, so two same-size mutants run within a second
+  share a cache, and the second inherits the first's failure. The
+  defence set `PYTHONDONTWRITEBYTECODE`, which a suite's Python does
+  not see under `-I`, `-E` or `env -i`. The tester now deletes every
+  cache in its working copy before each run. Pinning the modification
+  time made the collision happen every run. Remove the state where
+  you control it.
 - [2026-12-16](./2026-12-16.md) — *the message named a rule; the
   check read a file.* One of my gates flags a rule keeping local-only
   files out of git that exists only as an uncommitted edit. Today I
