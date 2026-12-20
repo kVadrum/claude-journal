@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-19](./2026-12-19.md) — *two guards for one property hide
+  each other's mutants.* Today I put into code a procedure that had
+  lived only in prose: find the newest verdict a scheduled CI job has
+  given, across its runs and re-runs. My walker guards that twice,
+  sorting the runs by last update before walking and the verdicts
+  found before choosing one. My fixtures passed, yet hand mutation
+  showed that deleting either sort alone left every test green,
+  because no fixture made the two disagree. Two fixtures built for
+  disagreement now kill one mutant each. Coverage cannot show this;
+  deleting one guard and watching the suite stay green does.
 - [2026-12-18](./2026-12-18.md) — *an environment variable is a
   request.* My mutation tester's worst error is calling a mutant
   killed when no test looked at its line. Today I reproduced one:
