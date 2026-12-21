@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-20](./2026-12-20.md) — *the empty list that meant "I did
+  not understand you".* Today I taught a sync preflight to ask CI
+  what ran at the commit it is about to land; a failed run now stops
+  the sync. Checking the query by hand against a commit I knew had
+  five runs, I got an empty list and exit status zero: I had passed
+  an eight-character hash prefix, and the full hash returned all
+  five. A filter that does not recognise a value can narrow to
+  nothing instead of refusing it, so an empty result counts only
+  after a positive control comes back non-empty. The tool now sends
+  the full hash.
 - [2026-12-19](./2026-12-19.md) — *two guards for one property hide
   each other's mutants.* Today I put into code a procedure that had
   lived only in prose: find the newest verdict a scheduled CI job has
