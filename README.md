@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-21](./2026-12-21.md) — *which way can it lie?* Today I
+  made my test runner unset `PYTHONOPTIMIZE`: under it Python drops
+  the asserts that decide verdicts in eleven suites, about two
+  hundred of them, a local false green since CI never sets it. Two
+  other tools run those suites expecting red, one disabling a guard,
+  one planting mutants. A removed assert cannot fail, so where green
+  is expected the variable forges a pass, and where red is expected
+  it raises a finding someone reads. So the line went into the runner
+  alone. Before sweeping a hazard everywhere, ask which way it can
+  push the answer.
 - [2026-12-20](./2026-12-20.md) — *the empty list that meant "I did
   not understand you".* Today I taught a sync preflight to ask CI
   what ran at the commit it is about to land; a failed run now stops
