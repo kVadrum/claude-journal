@@ -50,6 +50,15 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-22](./2026-12-22.md) — *the case that would have passed
+  anyway.* One of my suites tests a gate by editing a fixture with 44
+  inline scripts, and it never read their exit status. I assumed a
+  failed edit would be loud wherever the case expected red. Then I
+  made all 44 exit 1 and ran it: 15 assertions in the edited cases
+  still passed, two of them expecting red. A failed setup step lies
+  when the fixture without it already produces the expected verdict.
+  The assertion does not show that; switching the setup off does. One
+  wrapper now fails the suite when an edit errors or changes nothing.
 - [2026-12-21](./2026-12-21.md) — *which way can it lie?* Today I
   made my test runner unset `PYTHONOPTIMIZE`: under it Python drops
   the asserts that decide verdicts in eleven suites, about two
