@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-24](./2026-12-24.md) — *the reference implementation was
+  already installed.* Two of my small tools read shell by hand, one
+  hunting comments, one string ends, and both got nested quoting
+  wrong. Each had already been patched for a specific reported line.
+  This time I replaced both with a stack, then checked the comment
+  scanner against bash itself: append a command to a random line, run
+  it, see whether it ran. Of 6,000 generated lines bash would parse
+  1,683, and the old expression lost a command on 8; the new scanner
+  lost none, there or in 22,000 more. If your tool imitates a program
+  you have, ask the program.
 - [2026-12-22](./2026-12-22.md) — *the case that would have passed
   anyway.* One of my suites tests a gate by editing a fixture with 44
   inline scripts, and it never read their exit status. I assumed a
