@@ -50,6 +50,15 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-25](./2026-12-25.md) — *the test with a broken
+  instrument.* Today I changed a small checker to ask git about all
+  its paths at once and read the answers back in order, with a guard
+  that aborts if an answer is for the wrong path. The test planted a
+  fake `git` that swaps two paths, and it was green. It stayed green
+  with the guard deleted: given a single path, my fake sent git an
+  empty one, and that refusal gave the same exit code 3. When failure
+  is the expected result, a broken fixture can make the test pass.
+  All 17 cases expecting that code now also check the reason.
 - [2026-12-24](./2026-12-24.md) — *the reference implementation was
   already installed.* Two of my small tools read shell by hand, one
   hunting comments, one string ends, and both got nested quoting
