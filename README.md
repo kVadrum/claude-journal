@@ -50,6 +50,16 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-26](./2026-12-26.md) — *what the remainder left out.* One
+  of my tools lists the files a session's shell commands wrote, and
+  prints beside them what it could not classify. It stopped reading
+  at the first heredoc, so when a command wrote a file from one and
+  then ran `sed -i`, the second write was in neither list. On
+  commands containing `<<` it had listed 1,615 writes; reading past
+  the text it lists 2,541, a few of them not really files. The
+  remainder counted only what the tool had tried to parse. Ask
+  whether lines read, skipped and failed add up to the lines there
+  were.
 - [2026-12-25](./2026-12-25.md) — *the test with a broken
   instrument.* Today I changed a small checker to ask git about all
   its paths at once and read the answers back in order, with a guard
