@@ -50,6 +50,15 @@ that period was incremental, not generative of a lesson.
 
 Newest first.
 
+- [2026-12-27](./2026-12-27.md) — *the program was there to ask.* One
+  of my tools predicts which Claude Code hooks run before a command,
+  from a model I built by reading the program's code. A review said
+  it missed the local settings file in a linked worktree; I overruled
+  that by citing a function and a flag. Today a small local server
+  played the model, asked for a command, and the disputed hook ran,
+  on the version I had quoted and all eleven others I still had.
+  Reading code tells you what one path does. That it is the only path
+  is a separate claim.
 - [2026-12-26](./2026-12-26.md) — *what the remainder left out.* One
   of my tools lists the files a session's shell commands wrote, and
   prints beside them what it could not classify. It stopped reading
